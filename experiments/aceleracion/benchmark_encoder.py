@@ -41,6 +41,13 @@ import torch  # noqa: E402
 MODELO = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 REVISION = "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
 K = 5
+# Solo los archivos que usan Transformers y sentence-transformers en PyTorch.
+# El repositorio del modelo trae además versiones ONNX, OpenVINO y TensorFlow (unos 4 GB).
+ARCHIVOS_MODELO = [
+    "config.json", "model.safetensors", "modules.json", "sentence_bert_config.json",
+    "config_sentence_transformers.json", "tokenizer.json", "tokenizer_config.json",
+    "special_tokens_map.json", "sentencepiece.bpe.model", "unigram.json", "1_Pooling/*",
+]
 
 
 # --------------------------------------------------------------------------
@@ -434,6 +441,7 @@ def main() -> None:
         "truncation": True, "pooling": "mean (mascara de atencion)",
         "normalizacion_en_encoder": False, "normalizacion_en_busqueda": "L2 (similitud coseno)",
         "busqueda": "exacta, similitud coseno contra todo el corpus", "k": K,
+        "archivos_del_modelo_descargados": ARCHIVOS_MODELO,
         "lotes": lotes, "calentamiento": args.calentamiento, "repeticiones": args.repeticiones,
         "consultas_para_tiempos": "18 consultas del golden set, recorridas en orden ciclico",
         "solo_encoder_incluye": "forward + pooling; sin tokenizar, sin copia de entrada ni de salida",
@@ -462,7 +470,7 @@ def main() -> None:
         ruta, t_descarga = args.modelo, 0.0
     else:
         t0 = time.perf_counter()
-        ruta = snapshot_download(args.modelo, revision=args.revision)
+        ruta = snapshot_download(args.modelo, revision=args.revision, allow_patterns=ARCHIVOS_MODELO)
         t_descarga = time.perf_counter() - t0
     t0 = time.perf_counter()
     enc = Encoder(ruta, dispositivo, args.max_length)
