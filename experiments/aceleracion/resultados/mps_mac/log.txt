@@ -1,0 +1,21 @@
+[2026-12-13T18:58:27+00:00] Inicio  dispositivo=mps  etiqueta=mps_mac
+Commit 41c7aad39e1d0416cd6d23beeef7f69867e19965  arbol limpio: True  Python 3.11.15
+Tipo de maquina GCE: None  zona: None
+Prueba de humo: {'dispositivo': 'mps:0', 'resultado_correcto': True, 'ms': 270.996}
+Corpus: 80 fragmentos  Golden set: 18 consultas
+Descarga del modelo: 0.01 s  Carga en mps: 2.76 s
+Dispositivos: {'pesos': 'mps:0', 'entradas': 'mps:0', 'salida_antes_de_copiar_a_cpu': 'mps:0'}
+Primera inferencia (lote 1, sincronizada): 749.43 ms
+Lote 1: 5 de calentamiento + 30 medidos
+  lote 1 solo_encoder       p50 6.989 ms  p95 7.155 ms  143.1 textos/s
+  lote 1 extremo_a_extremo  p50 7.468 ms  p95 7.519 ms  133.9 textos/s
+Lote 8: 5 de calentamiento + 30 medidos
+  lote 8 solo_encoder       p50 27.989 ms  p95 28.220 ms  285.8 textos/s
+  lote 8 extremo_a_extremo  p50 28.955 ms  p95 29.071 ms  276.3 textos/s
+Indexacion de 80 fragmentos (lote 8, incluye tokenizar y copiar): 296.3 ms
+Calidad: Recall@5 0.9444  MRR 0.838  hit rate 0.9444  (18 consultas con docs_esperados)
+  Fallo EV-16: esperado ['KB-006'] obtenido ['KB-001', 'KB-001', 'KB-007', 'KB-001', 'KB-001']
+Truncamiento del corpus: 50/80 fragmentos superan 128 tokens; se pierde el 21.0 % de los tokens
+Pooling frente a sentence-transformers (CPU): coseno min 1.0  dif abs max 0.00e+00
+Equivalencia frente a CPU: {'coseno_min': 1.0, 'coseno_media': 1.0, 'dif_abs_max': 7.748603820800781e-07, 'consultas_con_top5_identico': '18/18'}
+[2026-12-13T18:58:36+00:00] Fin. Resultados en experiments/aceleracion/resultados/mps_mac

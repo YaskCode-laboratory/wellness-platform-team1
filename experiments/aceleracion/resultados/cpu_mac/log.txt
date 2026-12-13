@@ -1,0 +1,20 @@
+[2026-12-13T18:53:06+00:00] Inicio  dispositivo=cpu  etiqueta=cpu_mac
+Commit 41c7aad39e1d0416cd6d23beeef7f69867e19965  arbol limpio: True  Python 3.11.15
+Tipo de maquina GCE: None  zona: None
+Prueba de humo: {'dispositivo': 'cpu', 'resultado_correcto': True, 'ms': 0.467}
+Corpus: 80 fragmentos  Golden set: 18 consultas
+Descarga del modelo: 0.01 s  Carga en cpu: 2.22 s
+Dispositivos: {'pesos': 'cpu', 'entradas': 'cpu', 'salida_antes_de_copiar_a_cpu': 'cpu'}
+Primera inferencia (lote 1, sincronizada): 246.48 ms
+Lote 1: 5 de calentamiento + 30 medidos
+  lote 1 solo_encoder       p50 10.079 ms  p95 10.794 ms  99.2 textos/s
+  lote 1 extremo_a_extremo  p50 9.924 ms  p95 10.241 ms  100.8 textos/s
+Lote 8: 5 de calentamiento + 30 medidos
+  lote 8 solo_encoder       p50 49.105 ms  p95 62.337 ms  162.9 textos/s
+  lote 8 extremo_a_extremo  p50 50.824 ms  p95 89.528 ms  157.4 textos/s
+Indexacion de 80 fragmentos (lote 8, incluye tokenizar y copiar): 583.5 ms
+Calidad: Recall@5 0.9444  MRR 0.838  hit rate 0.9444  (18 consultas con docs_esperados)
+  Fallo EV-16: esperado ['KB-006'] obtenido ['KB-001', 'KB-001', 'KB-007', 'KB-001', 'KB-001']
+Truncamiento del corpus: 50/80 fragmentos superan 128 tokens; se pierde el 21.0 % de los tokens
+Pooling frente a sentence-transformers (CPU): coseno min 1.0  dif abs max 0.00e+00
+[2026-12-13T18:53:15+00:00] Fin. Resultados en experiments/aceleracion/resultados/cpu_mac

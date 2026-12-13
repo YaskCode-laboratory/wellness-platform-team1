@@ -1,0 +1,98 @@
+{
+  "fecha_utc": "2026-12-13T18:53:15+00:00",
+  "dispositivo": "cpu",
+  "prueba_de_humo": {
+    "dispositivo": "cpu",
+    "resultado_correcto": true,
+    "ms": 0.467
+  },
+  "dispositivos_tensores": {
+    "pesos": "cpu",
+    "entradas": "cpu",
+    "salida_antes_de_copiar_a_cpu": "cpu"
+  },
+  "descarga_modelo_s": 0.007,
+  "carga_modelo_s": 2.219,
+  "primera_inferencia_ms": 246.48,
+  "rendimiento": {
+    "lote_1": {
+      "solo_encoder": {
+        "n_mediciones": 30,
+        "unidad": "ms por lote",
+        "p50_ms": 10.0795,
+        "p95_ms": 10.7937,
+        "media_ms": 10.1641,
+        "min_ms": 9.6412,
+        "max_ms": 11.0331,
+        "cv_pct": 3.3,
+        "throughput_textos_s_p50": 99.21,
+        "throughput_textos_s_media": 98.39
+      },
+      "extremo_a_extremo": {
+        "n_mediciones": 30,
+        "unidad": "ms por lote",
+        "p50_ms": 9.9238,
+        "p95_ms": 10.2409,
+        "media_ms": 9.9673,
+        "min_ms": 9.8279,
+        "max_ms": 10.2638,
+        "cv_pct": 1.16,
+        "throughput_textos_s_p50": 100.77,
+        "throughput_textos_s_media": 100.33
+      }
+    },
+    "lote_8": {
+      "solo_encoder": {
+        "n_mediciones": 30,
+        "unidad": "ms por lote",
+        "p50_ms": 49.1047,
+        "p95_ms": 62.337,
+        "media_ms": 52.3227,
+        "min_ms": 48.7249,
+        "max_ms": 117.49,
+        "cv_pct": 24.26,
+        "throughput_textos_s_p50": 162.92,
+        "throughput_textos_s_media": 152.9
+      },
+      "extremo_a_extremo": {
+        "n_mediciones": 30,
+        "unidad": "ms por lote",
+        "p50_ms": 50.8238,
+        "p95_ms": 89.5279,
+        "media_ms": 58.3411,
+        "min_ms": 49.4974,
+        "max_ms": 145.3634,
+        "cv_pct": 33.18,
+        "throughput_textos_s_p50": 157.41,
+        "throughput_textos_s_media": 137.12
+      }
+    }
+  },
+  "indexacion_corpus_ms": 583.53,
+  "memoria": {
+    "rss_max_proceso_mb": 1252.1
+  },
+  "calidad_global": {
+    "n_casos": 18,
+    "precision_at_k": 0.6222,
+    "recall_at_k": 0.9444,
+    "mrr": 0.838,
+    "hit_rate": 0.9444
+  },
+  "truncamiento_corpus": {
+    "n_textos": 80,
+    "max_length": 128,
+    "tokens_media": 143.7,
+    "tokens_mediana": 149.5,
+    "tokens_min": 42,
+    "tokens_max": 294,
+    "textos_truncados": 50,
+    "pct_textos_truncados": 62.5,
+    "pct_tokens_perdidos": 21.0
+  },
+  "pooling_vs_sentence_transformers": {
+    "coseno_min": 1.0,
+    "coseno_media": 1.0,
+    "dif_abs_max": 0.0
+  }
+}
