@@ -1,0 +1,1005 @@
+{
+  "k": 5,
+  "criterio": "Recall@5 por documento (doc_id), con metrics.py del Sprint 1",
+  "denominador": "18 consultas con docs_esperados",
+  "global": {
+    "n_casos": 18,
+    "precision_at_k": 0.6222,
+    "recall_at_k": 0.9444,
+    "mrr": 0.838,
+    "hit_rate": 0.9444
+  },
+  "por_categoria": {
+    "carga_entrenamiento": {
+      "n_casos": 4,
+      "precision_at_k": 0.45,
+      "recall_at_k": 1.0,
+      "mrr": 0.6458,
+      "hit_rate": 1.0
+    },
+    "distribucion_intensidad": {
+      "n_casos": 2,
+      "precision_at_k": 0.7,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "hit_rate": 1.0
+    },
+    "nutricion": {
+      "n_casos": 2,
+      "precision_at_k": 0.4,
+      "recall_at_k": 0.5,
+      "mrr": 0.25,
+      "hit_rate": 0.5
+    },
+    "prevencion_lesiones": {
+      "n_casos": 3,
+      "precision_at_k": 0.6667,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "hit_rate": 1.0
+    },
+    "recuperacion": {
+      "n_casos": 2,
+      "precision_at_k": 0.8,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "hit_rate": 1.0
+    },
+    "tapering": {
+      "n_casos": 2,
+      "precision_at_k": 0.6,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "hit_rate": 1.0
+    },
+    "zonas_fisiologicas": {
+      "n_casos": 3,
+      "precision_at_k": 0.8,
+      "recall_at_k": 1.0,
+      "mrr": 1.0,
+      "hit_rate": 1.0
+    }
+  },
+  "consultas_sin_documento_esperado": {
+    "cantidad": 0,
+    "nota": "El golden set no contiene consultas sin documento esperado.",
+    "casos": []
+  },
+  "fallos_observados": [
+    {
+      "id": "EV-16",
+      "esperado": [
+        "KB-006"
+      ],
+      "obtenido": [
+        "KB-001",
+        "KB-001",
+        "KB-007",
+        "KB-001",
+        "KB-001"
+      ],
+      "recall_at_5": 0.0
+    }
+  ],
+  "detalle": [
+    {
+      "id": "EV-01",
+      "consulta": "¿Es cierto que no debo aumentar más de 10% mi kilometraje semanal?",
+      "categoria": "carga_entrenamiento",
+      "docs_esperados": [
+        "KB-001"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-005",
+          "chunk_index": 3,
+          "seccion": "Parámetros óptimos según la evidencia",
+          "similitud": 0.48
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-005",
+          "chunk_index": 6,
+          "seccion": "Ejemplo de aplicación",
+          "similitud": 0.4725
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-001",
+          "chunk_index": 10,
+          "seccion": "Principios operativos de progresión",
+          "similitud": 0.4537
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-001",
+          "chunk_index": 3,
+          "seccion": "La regla del 10%: origen, adopción y evidencia",
+          "similitud": 0.4526
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-001",
+          "chunk_index": 1,
+          "seccion": "La regla del 10%: origen, adopción y evidencia",
+          "similitud": 0.4497
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.3333,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-02",
+      "consulta": "Qué es el ratio de carga aguda crónica y cómo se calcula",
+      "categoria": "carga_entrenamiento",
+      "docs_esperados": [
+        "KB-001"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-001",
+          "chunk_index": 8,
+          "seccion": "Ratio de carga aguda:crónica (ACWR)",
+          "similitud": 0.6626
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-001",
+          "chunk_index": 6,
+          "seccion": "Ratio de carga aguda:crónica (ACWR)",
+          "similitud": 0.643
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-002",
+          "chunk_index": 4,
+          "seccion": "El modelo de cinco zonas",
+          "similitud": 0.54
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-001",
+          "chunk_index": 7,
+          "seccion": "Ratio de carga aguda:crónica (ACWR)",
+          "similitud": 0.5386
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-002",
+          "chunk_index": 2,
+          "seccion": "Los dos umbrales",
+          "similitud": 0.534
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-03",
+      "consulta": "Cuánto volumen puedo subir por semana si ya soy un corredor experimentado",
+      "categoria": "carga_entrenamiento",
+      "docs_esperados": [
+        "KB-001"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-005",
+          "chunk_index": 6,
+          "seccion": "Ejemplo de aplicación",
+          "similitud": 0.658
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-005",
+          "chunk_index": 3,
+          "seccion": "Parámetros óptimos según la evidencia",
+          "similitud": 0.5629
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-005",
+          "chunk_index": 7,
+          "seccion": "Relación con la distancia objetivo",
+          "similitud": 0.5047
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-001",
+          "chunk_index": 1,
+          "seccion": "La regla del 10%: origen, adopción y evidencia",
+          "similitud": 0.4973
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-003",
+          "chunk_index": 0,
+          "seccion": "El problema que resuelve",
+          "similitud": 0.4818
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.25,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-04",
+      "consulta": "Diferencia entre carga interna y carga externa de entrenamiento",
+      "categoria": "carga_entrenamiento",
+      "docs_esperados": [
+        "KB-001"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-001",
+          "chunk_index": 0,
+          "seccion": "Definición del concepto",
+          "similitud": 0.7244
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-004",
+          "chunk_index": 9,
+          "seccion": "Errores de entrenamiento como mecanismo",
+          "similitud": 0.5842
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-001",
+          "chunk_index": 3,
+          "seccion": "La regla del 10%: origen, adopción y evidencia",
+          "similitud": 0.5602
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-003",
+          "chunk_index": 4,
+          "seccion": "Base fisiológica",
+          "similitud": 0.5521
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-003",
+          "chunk_index": 0,
+          "seccion": "El problema que resuelve",
+          "similitud": 0.5493
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-05",
+      "consulta": "Qué es la zona 2 y qué beneficios tiene entrenarla",
+      "categoria": "zonas_fisiologicas",
+      "docs_esperados": [
+        "KB-002"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-002",
+          "chunk_index": 5,
+          "seccion": "Zona 2: por qué recibe atención desproporcionada",
+          "similitud": 0.5982
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-002",
+          "chunk_index": 9,
+          "seccion": "Zona 3 y la deriva hacia la intensidad media",
+          "similitud": 0.5428
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-004",
+          "chunk_index": 3,
+          "seccion": "Factores de riesgo con mejor respaldo",
+          "similitud": 0.5141
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-002",
+          "chunk_index": 6,
+          "seccion": "Zona 2: por qué recibe atención desproporcionada",
+          "similitud": 0.5123
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-001",
+          "chunk_index": 10,
+          "seccion": "Principios operativos de progresión",
+          "similitud": 0.5028
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-06",
+      "consulta": "Cuál es la diferencia entre el primer y el segundo umbral de lactato",
+      "categoria": "zonas_fisiologicas",
+      "docs_esperados": [
+        "KB-002"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-002",
+          "chunk_index": 1,
+          "seccion": "Los dos umbrales",
+          "similitud": 0.7338
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-002",
+          "chunk_index": 2,
+          "seccion": "Los dos umbrales",
+          "similitud": 0.5604
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-002",
+          "chunk_index": 5,
+          "seccion": "Zona 2: por qué recibe atención desproporcionada",
+          "similitud": 0.4995
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-002",
+          "chunk_index": 8,
+          "seccion": "Variabilidad interindividual",
+          "similitud": 0.4639
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-002",
+          "chunk_index": 0,
+          "seccion": "Fundamento del modelo de zonas",
+          "similitud": 0.4402
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-07",
+      "consulta": "Cómo calculo mis zonas de frecuencia cardíaca para correr",
+      "categoria": "zonas_fisiologicas",
+      "docs_esperados": [
+        "KB-002"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-002",
+          "chunk_index": 4,
+          "seccion": "El modelo de cinco zonas",
+          "similitud": 0.6672
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-002",
+          "chunk_index": 11,
+          "seccion": "Aplicación al sistema de recomendación",
+          "similitud": 0.618
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-002",
+          "chunk_index": 7,
+          "seccion": "Variabilidad interindividual",
+          "similitud": 0.5952
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-002",
+          "chunk_index": 0,
+          "seccion": "Fundamento del modelo de zonas",
+          "similitud": 0.4967
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-005",
+          "chunk_index": 6,
+          "seccion": "Ejemplo de aplicación",
+          "similitud": 0.476
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-08",
+      "consulta": "En qué consiste el entrenamiento polarizado ochenta veinte",
+      "categoria": "distribucion_intensidad",
+      "docs_esperados": [
+        "KB-003"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-003",
+          "chunk_index": 6,
+          "seccion": "Objeciones y matices",
+          "similitud": 0.6717
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-003",
+          "chunk_index": 4,
+          "seccion": "Base fisiológica",
+          "similitud": 0.6532
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-003",
+          "chunk_index": 9,
+          "seccion": "Aplicación por fase de entrenamiento",
+          "similitud": 0.6122
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-003",
+          "chunk_index": 0,
+          "seccion": "El problema que resuelve",
+          "similitud": 0.5997
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-003",
+          "chunk_index": 5,
+          "seccion": "Evidencia de respaldo",
+          "similitud": 0.5958
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-09",
+      "consulta": "Por qué es contraproducente correr siempre a ritmo medio cómodo",
+      "categoria": "distribucion_intensidad",
+      "docs_esperados": [
+        "KB-003",
+        "KB-002"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-003",
+          "chunk_index": 8,
+          "seccion": "Error frecuente: la deriva hacia la intensidad media",
+          "similitud": 0.6957
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-005",
+          "chunk_index": 3,
+          "seccion": "Parámetros óptimos según la evidencia",
+          "similitud": 0.6589
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-002",
+          "chunk_index": 9,
+          "seccion": "Zona 3 y la deriva hacia la intensidad media",
+          "similitud": 0.6415
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-007",
+          "chunk_index": 8,
+          "seccion": "Descanso completo",
+          "similitud": 0.6199
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-005",
+          "chunk_index": 4,
+          "seccion": "Los tres errores característicos",
+          "similitud": 0.6103
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-10",
+      "consulta": "Me duele la rodilla cada vez que salgo a correr, qué debo hacer",
+      "categoria": "prevencion_lesiones",
+      "docs_esperados": [
+        "KB-004"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-004",
+          "chunk_index": 8,
+          "seccion": "Lesiones por sobreuso más frecuentes",
+          "similitud": 0.3448
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-004",
+          "chunk_index": 10,
+          "seccion": "Señales de alerta",
+          "similitud": 0.2732
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-004",
+          "chunk_index": 7,
+          "seccion": "Lesiones por sobreuso más frecuentes",
+          "similitud": 0.2538
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-006",
+          "chunk_index": 5,
+          "seccion": "Proteína",
+          "similitud": 0.2518
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-006",
+          "chunk_index": 0,
+          "seccion": "Marco general",
+          "similitud": 0.2469
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-11",
+      "consulta": "Cuáles son los principales factores de riesgo de lesión en corredores",
+      "categoria": "prevencion_lesiones",
+      "docs_esperados": [
+        "KB-004"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-004",
+          "chunk_index": 1,
+          "seccion": "Factores de riesgo con mejor respaldo",
+          "similitud": 0.73
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-004",
+          "chunk_index": 5,
+          "seccion": "Factores biomecánicos",
+          "similitud": 0.6736
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-004",
+          "chunk_index": 4,
+          "seccion": "Factores biomecánicos",
+          "similitud": 0.6704
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-004",
+          "chunk_index": 3,
+          "seccion": "Factores de riesgo con mejor respaldo",
+          "similitud": 0.6584
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-004",
+          "chunk_index": 8,
+          "seccion": "Lesiones por sobreuso más frecuentes",
+          "similitud": 0.6308
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 1.0,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-12",
+      "consulta": "Cómo evito el dolor en la espinilla al aumentar entrenamientos",
+      "categoria": "prevencion_lesiones",
+      "docs_esperados": [
+        "KB-004"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-004",
+          "chunk_index": 10,
+          "seccion": "Señales de alerta",
+          "similitud": 0.5825
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-004",
+          "chunk_index": 3,
+          "seccion": "Factores de riesgo con mejor respaldo",
+          "similitud": 0.5382
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-001",
+          "chunk_index": 0,
+          "seccion": "Definición del concepto",
+          "similitud": 0.4953
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-007",
+          "chunk_index": 6,
+          "seccion": "Métodos de recuperación posteriores al ejercicio",
+          "similitud": 0.4932
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-007",
+          "chunk_index": 9,
+          "seccion": "Señales de recuperación insuficiente",
+          "similitud": 0.4921
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.4,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-13",
+      "consulta": "Cuánto debo reducir los kilómetros las semanas previas a una maratón",
+      "categoria": "tapering",
+      "docs_esperados": [
+        "KB-005"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-005",
+          "chunk_index": 6,
+          "seccion": "Ejemplo de aplicación",
+          "similitud": 0.7012
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-005",
+          "chunk_index": 3,
+          "seccion": "Parámetros óptimos según la evidencia",
+          "similitud": 0.5978
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-005",
+          "chunk_index": 7,
+          "seccion": "Relación con la distancia objetivo",
+          "similitud": 0.5749
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-003",
+          "chunk_index": 8,
+          "seccion": "Error frecuente: la deriva hacia la intensidad media",
+          "similitud": 0.481
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-006",
+          "chunk_index": 7,
+          "seccion": "Hidratación",
+          "similitud": 0.4468
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-14",
+      "consulta": "Durante la puesta a punto debo correr también más despacio",
+      "categoria": "tapering",
+      "docs_esperados": [
+        "KB-005"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-005",
+          "chunk_index": 6,
+          "seccion": "Ejemplo de aplicación",
+          "similitud": 0.598
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-005",
+          "chunk_index": 3,
+          "seccion": "Parámetros óptimos según la evidencia",
+          "similitud": 0.5534
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-005",
+          "chunk_index": 7,
+          "seccion": "Relación con la distancia objetivo",
+          "similitud": 0.5029
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-003",
+          "chunk_index": 8,
+          "seccion": "Error frecuente: la deriva hacia la intensidad media",
+          "similitud": 0.4929
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-001",
+          "chunk_index": 11,
+          "seccion": "Principios operativos de progresión",
+          "similitud": 0.4604
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-15",
+      "consulta": "Cuántos gramos de carbohidratos tomar por hora en carreras largas",
+      "categoria": "nutricion",
+      "docs_esperados": [
+        "KB-006"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-005",
+          "chunk_index": 6,
+          "seccion": "Ejemplo de aplicación",
+          "similitud": 0.5825
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-006",
+          "chunk_index": 4,
+          "seccion": "Hidratos de carbono",
+          "similitud": 0.5435
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-006",
+          "chunk_index": 3,
+          "seccion": "Hidratos de carbono",
+          "similitud": 0.5244
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-006",
+          "chunk_index": 7,
+          "seccion": "Hidratación",
+          "similitud": 0.5209
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-006",
+          "chunk_index": 6,
+          "seccion": "Recuperación posterior al esfuerzo",
+          "similitud": 0.5205
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 0.5,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-16",
+      "consulta": "Qué pasa si como muy poco para la cantidad que entreno",
+      "categoria": "nutricion",
+      "docs_esperados": [
+        "KB-006"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-001",
+          "chunk_index": 2,
+          "seccion": "La regla del 10%: origen, adopción y evidencia",
+          "similitud": 0.5294
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-001",
+          "chunk_index": 1,
+          "seccion": "La regla del 10%: origen, adopción y evidencia",
+          "similitud": 0.5122
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-007",
+          "chunk_index": 8,
+          "seccion": "Descanso completo",
+          "similitud": 0.4695
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-001",
+          "chunk_index": 5,
+          "seccion": "La regla del 10%: origen, adopción y evidencia",
+          "similitud": 0.4621
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-001",
+          "chunk_index": 3,
+          "seccion": "La regla del 10%: origen, adopción y evidencia",
+          "similitud": 0.4575
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "reciprocal_rank": 0.0,
+        "hit": 0.0
+      }
+    },
+    {
+      "id": "EV-17",
+      "consulta": "Cuántas horas necesito dormir si entreno con volumen alto",
+      "categoria": "recuperacion",
+      "docs_esperados": [
+        "KB-007"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-007",
+          "chunk_index": 4,
+          "seccion": "Sueño",
+          "similitud": 0.5981
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-007",
+          "chunk_index": 1,
+          "seccion": "Sueño",
+          "similitud": 0.5515
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-007",
+          "chunk_index": 3,
+          "seccion": "Sueño",
+          "similitud": 0.4628
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-007",
+          "chunk_index": 9,
+          "seccion": "Señales de recuperación insuficiente",
+          "similitud": 0.4187
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-004",
+          "chunk_index": 11,
+          "seccion": "Estrategias con respaldo razonable",
+          "similitud": 0.415
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    },
+    {
+      "id": "EV-18",
+      "consulta": "Sirven los baños de agua fría para recuperarse después de correr",
+      "categoria": "recuperacion",
+      "docs_esperados": [
+        "KB-007"
+      ],
+      "top5": [
+        {
+          "posicion": 1,
+          "doc_id": "KB-007",
+          "chunk_index": 6,
+          "seccion": "Métodos de recuperación posteriores al ejercicio",
+          "similitud": 0.5034
+        },
+        {
+          "posicion": 2,
+          "doc_id": "KB-006",
+          "chunk_index": 7,
+          "seccion": "Hidratación",
+          "similitud": 0.5003
+        },
+        {
+          "posicion": 3,
+          "doc_id": "KB-007",
+          "chunk_index": 7,
+          "seccion": "Recuperación activa",
+          "similitud": 0.415
+        },
+        {
+          "posicion": 4,
+          "doc_id": "KB-007",
+          "chunk_index": 8,
+          "seccion": "Descanso completo",
+          "similitud": 0.3693
+        },
+        {
+          "posicion": 5,
+          "doc_id": "KB-007",
+          "chunk_index": 10,
+          "seccion": "Aplicación al sistema de recomendación",
+          "similitud": 0.3514
+        }
+      ],
+      "metricas": {
+        "precision_at_k": 0.8,
+        "recall_at_k": 1.0,
+        "reciprocal_rank": 1.0,
+        "hit": 1.0
+      }
+    }
+  ]
+}

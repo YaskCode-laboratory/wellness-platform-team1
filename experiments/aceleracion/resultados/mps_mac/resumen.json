@@ -1,0 +1,105 @@
+{
+  "fecha_utc": "2026-12-13T18:58:36+00:00",
+  "dispositivo": "mps",
+  "prueba_de_humo": {
+    "dispositivo": "mps:0",
+    "resultado_correcto": true,
+    "ms": 270.996
+  },
+  "dispositivos_tensores": {
+    "pesos": "mps:0",
+    "entradas": "mps:0",
+    "salida_antes_de_copiar_a_cpu": "mps:0"
+  },
+  "descarga_modelo_s": 0.006,
+  "carga_modelo_s": 2.756,
+  "primera_inferencia_ms": 749.429,
+  "rendimiento": {
+    "lote_1": {
+      "solo_encoder": {
+        "n_mediciones": 30,
+        "unidad": "ms por lote",
+        "p50_ms": 6.9888,
+        "p95_ms": 7.1549,
+        "media_ms": 6.9936,
+        "min_ms": 6.8472,
+        "max_ms": 7.2881,
+        "cv_pct": 1.36,
+        "throughput_textos_s_p50": 143.09,
+        "throughput_textos_s_media": 142.99
+      },
+      "extremo_a_extremo": {
+        "n_mediciones": 30,
+        "unidad": "ms por lote",
+        "p50_ms": 7.4676,
+        "p95_ms": 7.5188,
+        "media_ms": 7.4412,
+        "min_ms": 7.209,
+        "max_ms": 7.5611,
+        "cv_pct": 1.02,
+        "throughput_textos_s_p50": 133.91,
+        "throughput_textos_s_media": 134.39
+      }
+    },
+    "lote_8": {
+      "solo_encoder": {
+        "n_mediciones": 30,
+        "unidad": "ms por lote",
+        "p50_ms": 27.9892,
+        "p95_ms": 28.2195,
+        "media_ms": 28.0303,
+        "min_ms": 27.742,
+        "max_ms": 28.3078,
+        "cv_pct": 0.45,
+        "throughput_textos_s_p50": 285.82,
+        "throughput_textos_s_media": 285.41
+      },
+      "extremo_a_extremo": {
+        "n_mediciones": 30,
+        "unidad": "ms por lote",
+        "p50_ms": 28.955,
+        "p95_ms": 29.0708,
+        "media_ms": 28.9443,
+        "min_ms": 28.7425,
+        "max_ms": 29.1569,
+        "cv_pct": 0.35,
+        "throughput_textos_s_p50": 276.29,
+        "throughput_textos_s_media": 276.39
+      }
+    }
+  },
+  "indexacion_corpus_ms": 296.26,
+  "memoria": {
+    "rss_max_proceso_mb": 1703.0,
+    "mps_memoria_asignada_mb": 472.4
+  },
+  "calidad_global": {
+    "n_casos": 18,
+    "precision_at_k": 0.6222,
+    "recall_at_k": 0.9444,
+    "mrr": 0.838,
+    "hit_rate": 0.9444
+  },
+  "truncamiento_corpus": {
+    "n_textos": 80,
+    "max_length": 128,
+    "tokens_media": 143.7,
+    "tokens_mediana": 149.5,
+    "tokens_min": 42,
+    "tokens_max": 294,
+    "textos_truncados": 50,
+    "pct_textos_truncados": 62.5,
+    "pct_tokens_perdidos": 21.0
+  },
+  "pooling_vs_sentence_transformers": {
+    "coseno_min": 1.0,
+    "coseno_media": 1.0,
+    "dif_abs_max": 0.0
+  },
+  "equivalencia_vs_cpu": {
+    "coseno_min": 1.0,
+    "coseno_media": 1.0,
+    "dif_abs_max": 7.748603820800781e-07,
+    "consultas_con_top5_identico": "18/18"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "modelo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "revision_pesos_y_tokenizer": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "dispositivo_pedido": "mps",
+  "etiqueta": "mps_mac",
+  "modo": "eager",
+  "precision": "float32",
+  "max_length": 128,
+  "padding": "max_length",
+  "truncation": true,
+  "pooling": "mean (mascara de atencion)",
+  "normalizacion_en_encoder": false,
+  "normalizacion_en_busqueda": "L2 (similitud coseno)",
+  "busqueda": "exacta, similitud coseno contra todo el corpus",
+  "k": 5,
+  "archivos_del_modelo_descargados": [
+    "config.json",
+    "model.safetensors",
+    "modules.json",
+    "sentence_bert_config.json",
+    "config_sentence_transformers.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "special_tokens_map.json",
+    "sentencepiece.bpe.model",
+    "unigram.json",
+    "1_Pooling/*"
+  ],
+  "lotes": [
+    1,
+    8
+  ],
+  "calentamiento": 5,
+  "repeticiones": 30,
+  "consultas_para_tiempos": "18 consultas del golden set, recorridas en orden ciclico",
+  "solo_encoder_incluye": "forward + pooling; sin tokenizar, sin copia de entrada ni de salida",
+  "extremo_a_extremo_incluye": "tokenizar + copia a dispositivo + forward + pooling + copia a CPU",
+  "sincronizacion": "torch.accelerator.synchronize() antes de iniciar y antes de detener (no en CPU)"
+}

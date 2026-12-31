@@ -1,0 +1,23 @@
+{
+  "fecha_utc": "2026-12-13T18:58:27+00:00",
+  "commit_sha": "41c7aad39e1d0416cd6d23beeef7f69867e19965",
+  "arbol_limpio": true,
+  "python": "3.11.15",
+  "sistema": "macOS-27.2.1-arm64-arm-64bit",
+  "arquitectura": "arm64",
+  "procesador": "arm",
+  "gce_tipo_maquina": null,
+  "gce_zona": null,
+  "versiones": {
+    "torch": "2.15.0",
+    "torch_tpu": null,
+    "libtpu": null,
+    "transformers": "5.27.1",
+    "tokenizers": "0.23.3",
+    "sentence-transformers": "6.3.0",
+    "huggingface-hub": "2.7.0",
+    "numpy": "2.4.6",
+    "langchain-text-splitters": "0.3.11",
+    "pyyaml": "6.0.4"
+  }
+}
